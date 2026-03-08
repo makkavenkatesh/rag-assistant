@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password by going to Settings and selecting Security."
+  },
+  {
+    "title": "Update Email",
+    "content": "Users can update their email address in Profile Settings."
+  },
+  {
+    "title": "Delete Account",
+    "content": "Users can delete their account from Settings under Privacy."
+  },
+  {
+    "title": "Subscription",
+    "content": "Users can upgrade or downgrade their subscription from the billing page."
+  },
+  {
+    "title": "Contact Support",
+    "content": "Users can contact support from the Help Center."
+  }
+]

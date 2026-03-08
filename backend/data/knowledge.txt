@@ -1,0 +1,9 @@
+Users can reset their password from Settings under Security.
+
+Users can update their email address in Profile Settings.
+
+Users can delete their account from Settings under Privacy.
+
+Users can contact support through the Help Center.
+
+Users can change notification preferences in Settings.
